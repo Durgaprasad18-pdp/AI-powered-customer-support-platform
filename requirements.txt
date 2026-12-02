@@ -1,0 +1,10 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+langgraph==1.2.25
+google-genai==2.34.0
+chromadb==1.5.9
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+httpx[socks]==0.29.0

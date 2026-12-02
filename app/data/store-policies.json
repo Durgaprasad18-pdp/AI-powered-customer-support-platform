@@ -1,0 +1,57 @@
+[
+  {
+    "id": "returns-window",
+    "section": "Returns · Eligibility",
+    "text": "Unused clothing and accessories can be returned within 30 calendar days of delivery. Keep the original tags attached. Final-sale items and used items are excluded.",
+    "keywords": "return returns eligibility eligible jacket clothes clothing product days policy size exchange",
+    "hi": {
+      "section": "वापसी · पात्रता",
+      "text": "इस्तेमाल न किए गए कपड़े और एक्सेसरीज़ डिलीवरी के 30 कैलेंडर दिनों के भीतर वापस किए जा सकते हैं। मूल टैग लगे होने चाहिए। फाइनल सेल वाले और इस्तेमाल किए गए सामान इस नीति में शामिल नहीं हैं।",
+      "keywords": "वापसी वापस लौटाना रिटर्न जैकेट कपड़े कपड़ा सामान दिन दिनों नीति पात्र पात्रता टैग साइज"
+    }
+  },
+  {
+    "id": "returns-process",
+    "section": "Returns · How to start",
+    "text": "To start a return, send your order number and the item name to store support. Support will confirm the return address and send packing instructions before you post the parcel.",
+    "keywords": "start initiate begin instructions address send package packaging how return steps",
+    "hi": {
+      "section": "वापसी · प्रक्रिया",
+      "text": "वापसी शुरू करने के लिए स्टोर सहायता टीम को ऑर्डर नंबर और सामान का नाम भेजें। पार्सल भेजने से पहले टीम वापसी का पता और पैकिंग के निर्देश बताएगी।",
+      "keywords": "वापसी वापस शुरू प्रक्रिया कैसे कहां कहाँ पता भेजना भेजें पैकिंग निर्देश पार्सल"
+    }
+  },
+  {
+    "id": "refund-timing",
+    "section": "Refunds · Processing time",
+    "text": "After the store receives and inspects a return, it issues the refund to the original payment method within five business days. Your payment provider may take additional time to show the credit.",
+    "keywords": "refund refunds payment processing time money credit how long refund received inspect",
+    "hi": {
+      "section": "रिफंड · समय",
+      "text": "वापस किया गया सामान मिलने और उसकी जाँच पूरी होने के बाद स्टोर मूल भुगतान माध्यम पर पाँच कार्यदिवसों के भीतर रिफंड जारी करता है। आपके भुगतान प्रदाता को रिफंड दिखाने में अतिरिक्त समय लग सकता है।",
+      "keywords": "रिफंड वापसी पैसे पैसा भुगतान कितना समय कब मिलेगा मिलने कार्यदिवस दिन पाँच पांच"
+    }
+  },
+  {
+    "id": "shipping-estimates",
+    "section": "Shipping · Delivery estimates",
+    "text": "Standard domestic shipping usually takes three to six business days after dispatch. The store sends a tracking update once the parcel leaves the warehouse.",
+    "keywords": "shipping ship delivery estimate dispatch domestic business days tracking standard",
+    "hi": {
+      "section": "शिपिंग · अनुमानित समय",
+      "text": "सामान भेजे जाने के बाद सामान्य घरेलू शिपिंग में आम तौर पर तीन से छह कार्यदिवस लगते हैं। पार्सल गोदाम से निकलने पर स्टोर ट्रैकिंग की जानकारी भेजता है।",
+      "keywords": "शिपिंग भेजने डिलीवरी कितना समय घरेलू ट्रैकिंग शिपमेंट डिस्पैच तीन छह दिन कार्यदिवस"
+    }
+  },
+  {
+    "id": "damaged-items",
+    "section": "Damaged items · Human review",
+    "text": "For a damaged or incorrect item, contact support with the order number and a photo of the item. A support agent reviews each claim and confirms the next steps.",
+    "keywords": "damaged damage defective broken faulty wrong incorrect item photo replacement claim",
+    "hi": {
+      "section": "क्षतिग्रस्त सामान · समीक्षा",
+      "text": "क्षतिग्रस्त या गलत सामान मिलने पर ऑर्डर नंबर और सामान की फोटो के साथ स्टोर सहायता टीम से संपर्क करें। सहायता टीम का एक एजेंट दावे की समीक्षा करके आगे के कदम बताएगा।",
+      "keywords": "खराब क्षतिग्रस्त टूटा टूटी गलत सामान जैकेट फोटो बदलना रिप्लेसमेंट शिकायत दावा संपर्क नीति"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="E-commerce support assistant and human review queue.">
+  <title>Storefront Support</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">S</span> Storefront Support</div>
+      <nav aria-label="App navigation">
+        <span id="mode" class="mode" role="status">Connecting</span>
+        <a href="/docs" target="_blank" rel="noopener">API docs</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Support workspace</h1>
+      <p>Answer store policy questions, check orders, and send exceptions to a person.</p>
+    </div>
+    <div class="workspace">
+      <section class="panel chat" aria-labelledby="chat-title">
+        <header class="panel-header">
+          <div>
+            <h2 id="chat-title">Customer chat</h2>
+            <p>Woodfern Outfitters · Demo store</p>
+          </div>
+          <button id="new-chat" class="secondary" type="button">New chat</button>
+        </header>
+        <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Conversation messages">
+          <div class="welcome" id="welcome">
+            <h3>How can I help?</h3>
+            <p>Ask about returns, orders, or delivery issues in English or Hindi.</p>
+          </div>
+        </div>
+        <div class="compose">
+          <div class="presets" aria-label="Sample questions">
+            <button type="button" data-prompt="Can I return a jacket after 12 days?">Return policy</button>
+            <button type="button" data-prompt="Track order 12345.">Track order #12345</button>
+            <button type="button" data-prompt="My jacket arrived damaged. Can you approve a replacement?">Damaged item</button>
+          </div>
+          <form id="chat-form">
+            <label for="question" class="visually-hidden">Customer message</label>
+            <textarea id="question" maxlength="1000" rows="1" required placeholder="Ask a question about your order…"></textarea>
+            <button id="send" class="primary" type="submit">Send</button>
+          </form>
+          <p class="feedback" id="feedback" role="status"></p>
+        </div>
+      </section>
+      <section class="panel tickets" aria-labelledby="tickets-title">
+        <header class="panel-header">
+          <div>
+            <h2 id="tickets-title">Human review</h2>
+            <p>Customer issues that need an agent</p>
+          </div>
+          <span class="count" id="ticket-count" aria-label="Open ticket count">0 open</span>
+        </header>
+        <div id="ticket-list" class="ticket-list" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
